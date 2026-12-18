@@ -1,0 +1,112 @@
+id,fleurs_id,split,speaker_gender,duration_sec,audio_path,category,lexical_transcript,display_text,rule_tags,audio_needed,qa_note,review_status
+KH-FLEURS-001,1612,dev,female,10.02,data/audio/KH-FLEURS-001.wav,numbers_and_measurements,ទឹកកំពុងហូរហារលើទំនបទឹកនៅផ្នែកមួយដែលមានប្រវែង 100 ហ្វីត,ទឹកកំពុងហូរហារលើទំនបទឹកនៅផ្នែកមួយដែលមានប្រវែង 100 ហ្វីត។,R1_verbatim|R2_numbers|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Verified the Arabic numeral measurement '100 ហ្វីត'.
+Removed stray zero-width spaces.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-002,1618,dev,male,12.48,data/audio/KH-FLEURS-002.wav,numbers_and_measurements,ភាគខាងជើង ឬតំបន់ sentinel range មានភ្នំខ្ពស់ៗជាងគេនៃទ្វីបអង់តាក់ទិក គឺភ្នំ vinson massif ដែលមានកំពូលកម្ពស់ 4892 ម៉ែត្រ ភ្នំ mount vinson,"ភាគខាងជើង ឬតំបន់ Sentinel Range មានភ្នំខ្ពស់ៗជាងគេនៃទ្វីបអង់តាក់ទិក គឺភ្នំ Vinson Massif ដែលមានកំពូលកម្ពស់ 4,892 ម៉ែត្រ ភ្នំ Mount Vinson។",R1_verbatim|R2_numbers|R3_currencies|R5_khmer_punct|R6_proper_nouns|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Added a thousand comma to '4,892 ម៉ែត្រ'.
+Capitalized English place names: Sentinel Range, Vinson Massif, and Mount Vinson.
+Restored the sentence-final Khmer period '។'.
+Verified foreign place-name boundaries against the audio.",pre_audited
+KH-FLEURS-003,1748,test,female,13.32,data/audio/KH-FLEURS-003.wav,numbers_and_measurements,មិនយូរប៉ុន្មាន ក្រុមអ្នកជួយសង្គ្រោះពន្លត់អគ្គីភ័យបានពន្លត់ភ្លើងចប់នៅម៉ោង 11 និង 35 នាទី យប់,មិនយូរប៉ុន្មាន ក្រុមអ្នកជួយសង្គ្រោះពន្លត់អគ្គីភ័យបានពន្លត់ភ្លើងចប់នៅម៉ោង 11 និង 35 នាទី យប់។,R1_verbatim|R2_numbers|R4_dates_times|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Kept the spoken clock time 'ម៉ោង 11 និង 35 នាទី យប់' in clean Arabic numerals.
+Removed stray zero-width spaces.
+Added the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-004,1773,test,male,13.32,data/audio/KH-FLEURS-004.wav,numbers_and_measurements,ការរំខានដល់ការគេង គឺជាដំណើរការនៃការដឹងខ្លួនដោយចេតនាក្នុងអំឡុងពេលគេងធម្មតារបស់អ្នក និងគេងលក់វិញក្នុងរយៈពេលបន្តិចក្រោយ 10-60 នាទី,ការរំខានដល់ការគេង គឺជាដំណើរការនៃការដឹងខ្លួនដោយចេតនាក្នុងអំឡុងពេលគេងធម្មតារបស់អ្នក និងគេងលក់វិញក្នុងរយៈពេលបន្តិចក្រោយ (10-60 នាទី)។,R1_verbatim|R2_numbers|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Formatted the numeric duration range inside parentheses as '(10-60 នាទី)'.
+Added the sentence-final Khmer period '។'.
+Checked the audio to confirm the natural pause before the time range.",pre_audited
+KH-FLEURS-005,1883,test,male,12.18,data/audio/KH-FLEURS-005.wav,numbers_and_measurements,ប្រឡោះបញ្ឈរនៅក្រោមស្ពានគឺមានកម្ពស់ 15 ម៉ែត្រ ការសាងសង់ត្រូវបានបញ្ចប់នៅខែសីហាឆ្នាំ 2011 ហើយការធ្វើចរាចរនឹងត្រូវបានផ្អាករហូតដល់ខែមីនាឆ្នាំ 2017,ប្រឡោះបញ្ឈរនៅក្រោមស្ពានគឺមានកម្ពស់ 15 ម៉ែត្រ។ ការសាងសង់ត្រូវបានបញ្ចប់នៅខែសីហាឆ្នាំ 2011 ហើយការធ្វើចរាចរនឹងត្រូវបានផ្អាករហូតដល់ខែមីនាឆ្នាំ 2017។,R1_verbatim|R2_numbers|R4_dates_times|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Formatted the height '15 ម៉ែត្រ' and ungrouped years 'ឆ្នាំ 2011' and 'ឆ្នាំ 2017'.
+Removed the stray space before the final Khmer period '។'.
+Checked the audio to confirm the sentence break after '15 ម៉ែត្រ។'.",pre_audited
+KH-FLEURS-006,1704,test,male,12.12,data/audio/KH-FLEURS-006.wav,dates_and_years,ក្នុងឆ្នាំ1990 តំបន់នេះបានបញ្ចូលទៅក្នុងបញ្ជីតំបន់បេតិកភ័ណ្ឌពិភពលោកដែលកំពុងរងគ្រោះថ្នាក់ ដោយសារតែការគំរាមកំហែងពីដីខ្សាច់នៃវាលរហោស្ថាន,ក្នុងឆ្នាំ 1990 តំបន់នេះបានបញ្ចូលទៅក្នុងបញ្ជីតំបន់បេតិកភ័ណ្ឌពិភពលោកដែលកំពុងរងគ្រោះថ្នាក់ ដោយសារតែការគំរាមកំហែងពីដីខ្សាច់នៃវាលរហោស្ថាន។,R1_verbatim|R4_dates_times|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Standardized spacing in 'ក្នុងឆ្នាំ 1990' without a comma in the year.
+Removed stray mid-word zero-width spaces.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-007,1705,test,male,11.28,data/audio/KH-FLEURS-007.wav,dates_and_years,នៅថ្ងៃទី15 ខែសីហា ឆ្នាំ1940 ក្រុមសម្ព័ន្ធមិត្តបានឈ្លានពានភាគខាងត្បូងប្រទេសបារាំង ការឈ្លានពាននេះ ហៅថៅ ប្រតិបត្តិការនាគរាជ,នៅថ្ងៃទី 15 ខែសីហា ឆ្នាំ 1940 ក្រុមសម្ព័ន្ធមិត្តបានឈ្លានពានភាគខាងត្បូងប្រទេសបារាំង ការឈ្លានពាននេះ ហៅថៅ “ប្រតិបត្តិការនាគរាជ”។,R1_verbatim|R4_dates_times|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken wording unchanged, including 'ហៅថៅ'.
+Standardized date spacing in 'ថ្ងៃទី 15 ខែសីហា ឆ្នាំ 1940'.
+Restored quotation marks around “ប្រតិបត្តិការនាគរាជ” and the final Khmer period '។'.
+Checked the audio to confirm the clause pause before the quoted operation name.",pre_audited
+KH-FLEURS-008,1721,test,male,11.10,data/audio/KH-FLEURS-008.wav,dates_and_years,ក្រោយពីទំនប់នេះត្រូវបានសាងសង់នៅឆ្នាំ1963 ទឹកជំនន់តាមរដូវ ដែលធ្លាប់នាំកករល្បាប់មកចាក់នៅពាសពេញទន្លេ ក៏ត្រូវបានរាំងស្ទះ,ក្រោយពីទំនប់នេះត្រូវបានសាងសង់នៅឆ្នាំ 1963 ទឹកជំនន់តាមរដូវ ដែលធ្លាប់នាំកករល្បាប់មកចាក់នៅពាសពេញទន្លេ ក៏ត្រូវបានរាំងស្ទះ។,R1_verbatim|R4_dates_times|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Standardized spacing for calendar year 'នៅឆ្នាំ 1963' without a comma.
+Removed stray zero-width spaces.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-009,1947,test,female,13.92,data/audio/KH-FLEURS-009.wav,dates_and_years,មុនពេលកងទ័ពមកដល់ប្រទេសហៃទីមិនបានជួបប្រទះបញ្ហាទាក់ទងនឹងជំងឺនេះទេ ចាប់តាំងពីទសវត្សឆ្នាំ 1800 មកម្ហេះ,មុនពេលកងទ័ពមកដល់ប្រទេសហៃទីមិនបានជួបប្រទះបញ្ហាទាក់ទងនឹងជំងឺនេះទេ ចាប់តាំងពីទសវត្សឆ្នាំ 1800 មកម្ហេះ។,R1_verbatim|R4_dates_times|R5_khmer_punct,false,"Kept all spoken wording unchanged.
+Verified the ungrouped decade year 'ទសវត្សឆ្នាំ 1800'.
+Removed stray zero-width spaces.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-010,1981,test,female,12.24,data/audio/KH-FLEURS-010.wav,dates_and_years,ប្រសិនបើអ្នកគ្រាន់តែធ្វើដំណើរកំសាន្តតាមនាវា នោះ អ្នកមិនត្រូវការទិដ្ឋាការដាច់ដោយឡែកនោះទេ គិតត្រឹមឆ្នាំ 2009,ប្រសិនបើអ្នកគ្រាន់តែធ្វើដំណើរកំសាន្តតាមនាវា នោះ អ្នកមិនត្រូវការទិដ្ឋាការដាច់ដោយឡែកនោះទេ (គិតត្រឹមឆ្នាំ 2009)។,R1_verbatim|R4_dates_times|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Formatted the parenthetical date qualifier '(គិតត្រឹមឆ្នាំ 2009)' without a year comma.
+Removed the stray space before the final Khmer period '។'.
+Checked the audio to verify the parenthetical closing aside.",pre_audited
+KH-FLEURS-011,1515,dev,female,11.94,data/audio/KH-FLEURS-011.wav,proper_nouns_and_english,វាគឺជាចំណាត់ថ្នាក់ cep លំដាប់ទីប្រាំរបស់ martelly ក្នុងរយៈពេលបួនឆ្នាំ,វាគឺជាចំណាត់ថ្នាក់ CEP លំដាប់ទីប្រាំរបស់ Martelly ក្នុងរយៈពេលបួនឆ្នាំ។,R1_verbatim|R5_khmer_punct|R6_proper_nouns,false,"Kept all spoken words unchanged.
+Restored uppercase acronym 'CEP' and capitalized surname 'Martelly'.
+Removed stray zero-width spaces.
+Added the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-012,1597,dev,male,9.96,data/audio/KH-FLEURS-012.wav,proper_nouns_and_english,ប្រាក់អាចប្តូរបាននៅធនាគារតែមួយគត់នៅលើកោះនេះ ដែលមានទីតាំងនៅ stanley ទល់មុខហាងលក់ទំនិញ fic west,ប្រាក់អាចប្តូរបាននៅធនាគារតែមួយគត់នៅលើកោះនេះ ដែលមានទីតាំងនៅ Stanley ទល់មុខហាងលក់ទំនិញ FIC West។,R1_verbatim|R5_khmer_punct|R6_proper_nouns|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Restored proper casing for place name 'Stanley' and store name 'FIC West'.
+Removed stray zero-width spaces and added the final Khmer period '។'.
+Checked the audio to confirm pronunciation of the foreign store acronym.",pre_audited
+KH-FLEURS-013,1703,test,male,11.88,data/audio/KH-FLEURS-013.wav,proper_nouns_and_english,កាលពីម្សិលមិញអតីតប្រធានាធិបតីប្រទេស ហៃទី លោក ម៉ាថេលី martelly បានស្បថនៅក្នុងក្រុមប្រឹក្សាបោះឆ្នោតបណ្តោះអាសន្ន cep ថ្មីដែលមានសមាជិកប្រាំបួននាក់,កាលពីម្សិលមិញអតីតប្រធានាធិបតីប្រទេស ហៃទី លោក ម៉ាថេលី (Martelly) បានស្បថនៅក្នុងក្រុមប្រឹក្សាបោះឆ្នោតបណ្តោះអាសន្ន (CEP) ថ្មីដែលមានសមាជិកប្រាំបួននាក់។,R1_verbatim|R5_khmer_punct|R6_proper_nouns,false,"Kept all spoken words unchanged.
+Restored parenthetical English glosses '(Martelly)' and '(CEP)' beside their Khmer forms.
+Added the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-014,1736,test,female,13.32,data/audio/KH-FLEURS-014.wav,proper_nouns_and_english,រ៉ូឡេនដូ ម៉ិនដូហ្សា rolando mendoza បានបាញ់កាំភ្លើង m16 របស់គាត់មកលើភ្ញៀវទេសចរ,រ៉ូឡេនដូ ម៉ិនដូហ្សា (Rolando Mendoza) បានបាញ់កាំភ្លើង M16 របស់គាត់មកលើភ្ញៀវទេសចរ។,R1_verbatim|R2_numbers|R5_khmer_punct|R6_proper_nouns,false,"Kept all spoken words unchanged.
+Restored parenthetical proper name '(Rolando Mendoza)' and uppercase model 'M16'.
+Removed stray zero-width spaces.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-015,1805,test,female,13.26,data/audio/KH-FLEURS-015.wav,proper_nouns_and_english,ឡានក្រុង scotturb 403 ធ្វើដំណើរយ៉ាងទៀងទាត់ទៅ sintra ដោយឈប់នៅត្រង់ cabo da roca,ឡានក្រុង Scotturb 403 ធ្វើដំណើរយ៉ាងទៀងទាត់ទៅ Sintra ដោយឈប់នៅត្រង់ Cabo da Roca។,R1_verbatim|R2_numbers|R5_khmer_punct|R6_proper_nouns|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Formatted bus route 'Scotturb 403' and place names 'Sintra' and 'Cabo da Roca'.
+Added the sentence-final Khmer period '។'.
+Checked the audio to verify the foreign route and place names.",pre_audited
+KH-FLEURS-016,1561,dev,female,12.72,data/audio/KH-FLEURS-016.wav,punctuation_and_clauses,សង្កាត់ភាគច្រើនទទួលបានសេវាពីរថយន្តក្រុងតូចៗរបស់ជប៉ុន ដែលមានផាសុកភាព និងមាំល្អ,សង្កាត់ភាគច្រើនទទួលបានសេវាពីរថយន្តក្រុងតូចៗរបស់ជប៉ុន ដែលមានផាសុកភាព និងមាំល្អ។,R1_verbatim|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Retained Khmer reduplication 'តូចៗ' and natural clause spacing.
+Removed inconsistent zero-width spaces.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-017,1570,dev,female,11.58,data/audio/KH-FLEURS-017.wav,punctuation_and_clauses,វាក៏ពុំមានសិទ្ធិអំណាច ដើម្បីបដិសេធច្បាប់ពន្ធ និងពន្ធគយរវាងរដ្ឋនីមួយៗនោះដែរ,វាក៏ពុំមានសិទ្ធិអំណាច ដើម្បីបដិសេធច្បាប់ពន្ធ និងពន្ធគយរវាងរដ្ឋនីមួយៗនោះដែរ។,R1_verbatim|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Removed a stray zero-width space inside 'រដ្ឋនីមួយៗ'.
+Kept clean clause spacing and added the final Khmer period '។'.",pre_audited
+KH-FLEURS-018,1831,test,male,15.60,data/audio/KH-FLEURS-018.wav,punctuation_and_clauses,ឧទ្យានជាតិផ្លីតវ៉ាស លេខស៍ plitvice lakes គ្របដណ្ដប់ដោយព្រៃយ៉ាងក្រាស់ ជាពិសេសគឺពពួកដើមឈើខ្ពស់ៗ មានសំបកហ្មត់ល្អ និងលាយឡំដោយពពួកព្រៃឈើនៅតំបន់ភ្នំខ្ពស់ និងតំបន់ម៉េឌីទែរ៉ាណេ,ឧទ្យានជាតិផ្លីតវ៉ាស លេខស៍ (Plitvice Lakes) គ្របដណ្ដប់ដោយព្រៃយ៉ាងក្រាស់ ជាពិសេសគឺពពួកដើមឈើខ្ពស់ៗ មានសំបកហ្មត់ល្អ និងលាយឡំដោយពពួកព្រៃឈើនៅតំបន់ភ្នំខ្ពស់ និងតំបន់ម៉េឌីទែរ៉ាណេ។,R1_verbatim|R5_khmer_punct|R6_proper_nouns|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Capitalized the parenthetical park name '(Plitvice Lakes)' and kept 'ខ្ពស់ៗ'.
+Removed the trailing zero-width space after the Khmer period '។'.
+Checked the audio to verify clause breaks across this long descriptive sentence.",pre_audited
+KH-FLEURS-019,1933,test,male,11.10,data/audio/KH-FLEURS-019.wav,punctuation_and_clauses,ទីបំផុតមានសត្វឆ្មាតូចៗជាច្រើន រួមទាំងសត្វឆ្មារព្រៃ ដែលស៊ីចំណីតូចៗជាច្រើនទៀត ដូចជាសត្វល្អិត សត្វកកេរ សត្វបង្គួយ និងបក្សីនានា,ទីបំផុតមានសត្វឆ្មាតូចៗជាច្រើន (រួមទាំងសត្វឆ្មារព្រៃ) ដែលស៊ីចំណីតូចៗជាច្រើនទៀត ដូចជាសត្វល្អិត សត្វកកេរ សត្វបង្គួយ និងបក្សីនានា។,R1_verbatim|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Restored the parenthetical qualifier '(រួមទាំងសត្វឆ្មារព្រៃ)' and kept 'តូចៗ'.
+Added the sentence-final Khmer period '។'.
+Checked the audio to confirm the parenthetical pause and intonation.",pre_audited
+KH-FLEURS-020,1982,test,female,13.20,data/audio/KH-FLEURS-020.wav,punctuation_and_clauses,ស្ត្រី៖ ស្ត្រីជាអ្នកធ្វើដំណើរ ត្រូវបានណែនាំឱ្យនិយាយថា ខ្លួនបានរៀបការរួចហើយ ដោយមិនថាបានរៀបការពិតប្រាកដ ឬអត់នោះទេ,ស្ត្រី៖ ស្ត្រីជាអ្នកធ្វើដំណើរ ត្រូវបានណែនាំឱ្យនិយាយថា ខ្លួនបានរៀបការរួចហើយ ដោយមិនថាបានរៀបការពិតប្រាកដ ឬអត់នោះទេ។,R1_verbatim|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Retained the Khmer colon 'ស្ត្រី៖' introducing the travel advisory topic.
+Removed stray zero-width spaces and added the final Khmer period '។'.
+Checked the audio to confirm the topic pause after 'ស្ត្រី៖'.",pre_audited
+KH-FLEURS-021,1551,dev,male,12.84,data/audio/KH-FLEURS-021.wav,questions_and_intonation,ពួកគេកំពុងព្យាយាមធ្វើការកំណត់ថា តើការធ្លាក់បុកនេះមានទំហំធំប៉ុណ្ណា ហើយថាតើផែនដីនឹងរងប៉ះពាល់ដោយសារការធ្លាក់បុកនេះយ៉ាងដូចម្តេចខ្លះ,ពួកគេកំពុងព្យាយាមធ្វើការកំណត់ថា តើការធ្លាក់បុកនេះមានទំហំធំប៉ុណ្ណា ហើយថាតើផែនដីនឹងរងប៉ះពាល់ដោយសារការធ្លាក់បុកនេះយ៉ាងដូចម្តេចខ្លះ។,R1_verbatim|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Recognized 'តើ' and 'ហើយថាតើ' here as indirect reported questions ('កំណត់ថា តើ...').
+Checked the audio to confirm statement intonation and ended with Khmer '។' instead of '?'.",pre_audited
+KH-FLEURS-022,1700,test,female,9.84,data/audio/KH-FLEURS-022.wav,punctuation_and_clauses,នៅក្រោមសមុទ្រវាកាន់តែស្តើង ហើយនៅក្រោមតំបន់ខ្ពង់រាបវាកាន់តែក្រាស់,នៅក្រោមសមុទ្រវាកាន់តែស្តើង ហើយនៅក្រោមតំបន់ខ្ពង់រាបវាកាន់តែក្រាស់។,R1_verbatim|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Retained clean clause spacing before 'ហើយ' between the two contrasted clauses.
+Restored the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-023,1728,test,female,11.40,data/audio/KH-FLEURS-023.wav,questions_and_intonation,ទឹកស្ពៃក្ដោបក្រឡុក ប្រែប្រួលពណ៌អាស្រ័យលើថាតើសារធាតុគីមីនោះជាអាស៊ីត ឬបាស អាល់កាឡាំង,ទឹកស្ពៃក្ដោបក្រឡុក ប្រែប្រួលពណ៌អាស្រ័យលើថាតើសារធាតុគីមីនោះជាអាស៊ីត ឬបាស (អាល់កាឡាំង)។,R1_verbatim|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Restored the parenthetical synonym '(អាល់កាឡាំង)'.
+Checked the audio to confirm embedded 'ថាតើ... ឬ...' is an indirect statement ending in '។' rather than '?'.",pre_audited
+KH-FLEURS-024,1770,test,male,10.80,data/audio/KH-FLEURS-024.wav,questions_and_intonation,ការនេះវាហាក់ដូចជាសមពិតមែន ពីព្រោះដូចជាមានអារម្មណ៍ថា ផែនដីមិនកំពុងតែធ្វើចលនានោះទេត្រូវ ឬអត់,ការនេះវាហាក់ដូចជាសមពិតមែន ពីព្រោះដូចជាមានអារម្មណ៍ថា ផែនដីមិនកំពុងតែធ្វើចលនានោះទេត្រូវ ឬអត់?,R1_verbatim|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken words unchanged.
+Removed stray zero-width spaces.
+Checked the audio to confirm rising question intonation on 'ត្រូវ ឬអត់?' and applied '?' instead of '។'.",pre_audited
+KH-FLEURS-025,1825,test,male,12.36,data/audio/KH-FLEURS-025.wav,punctuation_and_clauses,ប្រសិនបើអ្នកចង់ឱ្យជោគជ័យនឹងសកម្មភាពនេះ អ្នកនឹងត្រូវចាប់ផ្តើមធ្វើឱ្យបានកាន់តែឆាប់កាន់តែល្អ ដើម្បីទទួលបានកន្លែងបោះជំរំ ដែលនៅក្បែរតន្ត្រី,ប្រសិនបើអ្នកចង់ឱ្យជោគជ័យនឹងសកម្មភាពនេះ អ្នកនឹងត្រូវចាប់ផ្តើមធ្វើឱ្យបានកាន់តែឆាប់កាន់តែល្អ ដើម្បីទទួលបានកន្លែងបោះជំរំ ដែលនៅក្បែរតន្ត្រី។,R1_verbatim|R5_khmer_punct,false,"Kept all spoken words unchanged.
+Maintained clean spacing across the multi-clause conditional sentence.
+Removed stray zero-width spaces and restored the final Khmer period '។'.",pre_audited
+KH-FLEURS-026,1580,dev,male,14.34,data/audio/KH-FLEURS-026.wav,currencies_and_quantities,"នៅទូទាំងសហរដ្ឋអាមេរិក មានករណីជំងឺរមួលសាច់ដុំច្រើនកន្លែង ms ប្រមាណជា 400,000 ដែលធ្វើឱ្យវាក្លាយជាជំងឺសរសៃប្រសាទឈានមុខគេក្នុងចំណោមមនុស្សវ័យក្មេងនិងមនុស្សវ័យកណ្តាល","នៅទូទាំងសហរដ្ឋអាមេរិក មានករណីជំងឺរមួលសាច់ដុំច្រើនកន្លែង (MS) ប្រមាណជា 400,000 ដែលធ្វើឱ្យវាក្លាយជាជំងឺសរសៃប្រសាទឈានមុខគេក្នុងចំណោមមនុស្សវ័យក្មេងនិងមនុស្សវ័យកណ្តាល។",R1_verbatim|R2_numbers|R3_currencies|R5_khmer_punct|R6_proper_nouns,false,"Kept all spoken words unchanged.
+Verified the comma-grouped quantity '400,000'.
+Capitalized the medical acronym inside parentheses as '(MS)'.
+Removed stray zero-width spaces and restored the final Khmer period '។'.",pre_audited
+KH-FLEURS-027,1648,dev,female,11.58,data/audio/KH-FLEURS-027.wav,currencies_and_quantities,មិនមានព្រៃឈើធំ ៗ នៅក្នុងដែនដីកាណាន canaan ទេ ដូច្នេះ ឈើមានតម្លៃថ្លៃណាស់,មិនមានព្រៃឈើធំៗ នៅក្នុងដែនដីកាណាន (Canaan) ទេ ដូច្នេះ ឈើមានតម្លៃថ្លៃណាស់។,R1_verbatim|R3_currencies|R5_khmer_punct|R6_proper_nouns,false,"Kept all spoken pricing and cost wording unchanged.
+Closed the stray space before Khmer reduplication 'ធំៗ'.
+Restored the parenthetical proper noun '(Canaan)'.
+Added the sentence-final Khmer period '។'.",pre_audited
+KH-FLEURS-028,1720,test,male,10.14,data/audio/KH-FLEURS-028.wav,currencies_and_quantities,សូកូឡាក្ដៅធ្វើឡើងតាមស្តង់ដារបែលហ្សិក ទឹកផ្លែឈើមានតម្លៃថ្លៃបន្តិច ប៉ុន្តែមានឱសជាតិឈ្ងុយឆ្ងាញ់,សូកូឡាក្ដៅធ្វើឡើងតាមស្តង់ដារបែលហ្សិក។ ទឹកផ្លែឈើមានតម្លៃថ្លៃបន្តិច ប៉ុន្តែមានឱសជាតិឈ្ងុយឆ្ងាញ់។,R1_verbatim|R3_currencies|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken pricing wording unchanged.
+Removed stray zero-width spaces.
+Added both sentence-ending Khmer periods '។'.
+Checked the audio to confirm the sentence boundary after 'បែលហ្សិក។'.",pre_audited
+KH-FLEURS-029,1829,test,female,15.78,data/audio/KH-FLEURS-029.wav,currencies_and_quantities,អ្នកដំណើរដែលត្រូវជាប់ពន្ធយ៉ាងខ្លាំងនៅក្នុងប្រទេសមួយចំនួន ពេលខ្លះ ក៏អាចសន្សំបានប្រាក់យ៉ាងច្រើនដែរ ជាពិសេសលើផលិតផលដូចជា គ្រឿងស្រវឹង និងផលិតផលថ្នាំជក់,អ្នកដំណើរដែលត្រូវជាប់ពន្ធយ៉ាងខ្លាំងនៅក្នុងប្រទេសមួយចំនួន ពេលខ្លះ ក៏អាចសន្សំបានប្រាក់យ៉ាងច្រើនដែរ ជាពិសេសលើផលិតផលដូចជា គ្រឿងស្រវឹង និងផលិតផលថ្នាំជក់។,R1_verbatim|R3_currencies|R5_khmer_punct|R7_audio_disambig,true,"Kept all spoken tax and money-savings wording unchanged.
+Removed stray zero-width spaces and restored the final Khmer period '។'.
+Checked the audio to verify clause pauses across this long utterance.",pre_audited
+KH-FLEURS-030,1979,test,female,10.20,data/audio/KH-FLEURS-030.wav,currencies_and_quantities,រូបិយប័ណ្ណផ្លូវការរបស់ហ្វកឡែនស៍គឺ ផោនហ្វកឡែនស៍ ដែលមានតម្លៃស្មើនឹងមួយផោនអង់គ្លេស,រូបិយប័ណ្ណផ្លូវការរបស់ហ្វកឡែនស៍គឺ ផោនហ្វកឡែនស៍ ដែលមានតម្លៃស្មើនឹងមួយផោនអង់គ្លេស។,R1_verbatim|R3_currencies|R5_khmer_punct,false,"Kept spoken currency wording unchanged ('ផោនហ្វកឡែនស៍' and 'មួយផោនអង់គ្លេស').
+Restored the sentence-final Khmer period '។'.",pre_audited
